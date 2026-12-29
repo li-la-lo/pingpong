@@ -2,7 +2,7 @@ const assert = require('assert');
 const createApp = require('../src/app');
 
 const server = createApp().listen(0, async () => {
-  const base = `http://127.0.0.1:${server.address().port}`;
+  const base = `http://127.0.0.1:${server.address().port}`
   try {
     const ping = await (await fetch(`${base}/ping`)).json();
     assert.strictEqual(ping.message, 'pong');
