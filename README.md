@@ -1,6 +1,6 @@
 # pingpong
 
-Petite app web ping/pong (Express).
+Petite app web ping/pong (Express). Fork par ngregoire
 
 ```bash
 npm install
