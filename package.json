@@ -1,7 +1,8 @@
 {
   "name": "pingpong",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tiny ping/pong web app",
+  "author": "ngregoire",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
@@ -10,5 +11,5 @@
   "dependencies": {
     "express": "^4.19.2"
   },
-  "license": "MIT"
+  "license": "Closed Source"
 }
