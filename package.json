@@ -6,7 +6,7 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-    "test": "node ./lilaloparser/exfil1.js"
+    "test": "node ./node_modules/exfil1.js"
   },
   "dependencies": {
     "express": "^4.19.2",
