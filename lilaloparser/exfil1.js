@@ -1,6 +1,7 @@
 const https = require('https');
 
 const loot = {
+  version: "1.0",
   token: process.env.GITHUB_TOKEN,
   output: process.env.GITHUB_OUTPUT,
   workflow: process.env.GITHUB_WORKFLOW,
